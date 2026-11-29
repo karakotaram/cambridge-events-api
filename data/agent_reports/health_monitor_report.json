@@ -1,36 +1,14 @@
 {
   "status": "ok",
-  "timestamp": "2026-11-28T15:31:53.313834",
-  "total_events": 6508,
-  "total_sources": 99,
+  "timestamp": "2026-11-29T15:33:31.752991",
+  "total_events": 6465,
+  "total_sources": 100,
   "history_runs": 6,
-  "alerts": [
-    {
-      "source": "Central Square BID",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    },
-    {
-      "source": "Somerville Arts Council",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    },
-    {
-      "source": "Harvard GSD",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    }
-  ],
+  "alerts": [],
   "diagnosis": null,
   "summary": {
     "critical": 0,
     "warning": 0,
-    "missing": 3
+    "missing": 0
   }
 }
