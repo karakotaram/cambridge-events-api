@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-02T02:06:38.701360",
-  "total_events": 6297,
-  "total_sources": 99,
+  "timestamp": "2026-12-03T07:02:29.200785",
+  "total_events": 6265,
+  "total_sources": 100,
   "history_runs": 6,
   "alerts": [
     {
       "source": "Harvard-Radcliffe Dramatic Club",
       "severity": "WARNING",
       "current": 9,
-      "average": 23.2,
-      "message": "9 events vs avg 23 (39%)"
+      "average": 20.3,
+      "message": "9 events vs avg 20 (44%)"
     },
     {
-      "source": "Lamplighter Brewing",
+      "source": "Woodberry Poetry Room",
       "severity": "WARNING",
-      "current": 3,
-      "average": 14.7,
-      "message": "3 events vs avg 15 (20%)"
+      "current": 1,
+      "average": 2.3,
+      "message": "1 events vs avg 2 (43%)"
     },
     {
       "source": "24 Hour Music",
@@ -25,19 +25,12 @@
       "current": 0,
       "average": 2.0,
       "message": "Source disappeared from data (avg: 2)"
-    },
-    {
-      "source": "Central Square BID",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
     }
   ],
   "diagnosis": null,
   "summary": {
     "critical": 0,
     "warning": 2,
-    "missing": 2
+    "missing": 1
   }
 }
