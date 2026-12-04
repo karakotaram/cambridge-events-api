@@ -1,24 +1,10 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-03T07:02:29.200785",
-  "total_events": 6265,
+  "timestamp": "2026-12-04T14:47:07.626868",
+  "total_events": 6288,
   "total_sources": 100,
   "history_runs": 6,
   "alerts": [
-    {
-      "source": "Harvard-Radcliffe Dramatic Club",
-      "severity": "WARNING",
-      "current": 9,
-      "average": 20.3,
-      "message": "9 events vs avg 20 (44%)"
-    },
-    {
-      "source": "Woodberry Poetry Room",
-      "severity": "WARNING",
-      "current": 1,
-      "average": 2.3,
-      "message": "1 events vs avg 2 (43%)"
-    },
     {
       "source": "24 Hour Music",
       "severity": "MISSING",
@@ -30,7 +16,7 @@
   "diagnosis": null,
   "summary": {
     "critical": 0,
-    "warning": 2,
+    "warning": 0,
     "missing": 1
   }
 }
