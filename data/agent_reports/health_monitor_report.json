@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-05T15:37:37.465056",
-  "total_events": 6235,
-  "total_sources": 99,
+  "timestamp": "2026-12-06T15:39:44.513866",
+  "total_events": 6015,
+  "total_sources": 100,
   "history_runs": 6,
   "alerts": [
     {
-      "source": "Cambridge Art Association",
+      "source": "Harvard Museums of Science & Culture",
       "severity": "WARNING",
       "current": 1,
-      "average": 2.3,
-      "message": "1 events vs avg 2 (43%)"
+      "average": 2.7,
+      "message": "1 events vs avg 3 (38%)"
     },
     {
       "source": "24 Hour Music",
@@ -18,19 +18,12 @@
       "current": 0,
       "average": 2.0,
       "message": "Source disappeared from data (avg: 2)"
-    },
-    {
-      "source": "Central Square BID",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
     }
   ],
   "diagnosis": null,
   "summary": {
     "critical": 0,
     "warning": 1,
-    "missing": 2
+    "missing": 1
   }
 }
