@@ -1,19 +1,40 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-06T15:39:44.513866",
-  "total_events": 6015,
-  "total_sources": 100,
+  "timestamp": "2026-12-07T19:10:08.777070",
+  "total_events": 5898,
+  "total_sources": 99,
   "history_runs": 6,
   "alerts": [
+    {
+      "source": "Harvard Book Store",
+      "severity": "WARNING",
+      "current": 12,
+      "average": 25.3,
+      "message": "12 events vs avg 25 (47%)"
+    },
     {
       "source": "Harvard Museums of Science & Culture",
       "severity": "WARNING",
       "current": 1,
-      "average": 2.7,
-      "message": "1 events vs avg 3 (38%)"
+      "average": 2.2,
+      "message": "1 events vs avg 2 (46%)"
     },
     {
-      "source": "24 Hour Music",
+      "source": "Central Square BID",
+      "severity": "MISSING",
+      "current": 0,
+      "average": 1.0,
+      "message": "Source disappeared from data (avg: 1)"
+    },
+    {
+      "source": "Brickbottom Gallery",
+      "severity": "MISSING",
+      "current": 0,
+      "average": 1.0,
+      "message": "Source disappeared from data (avg: 1)"
+    },
+    {
+      "source": "Cambridge Society for Early Music",
       "severity": "MISSING",
       "current": 0,
       "average": 2.0,
@@ -23,7 +44,7 @@
   "diagnosis": null,
   "summary": {
     "critical": 0,
-    "warning": 1,
-    "missing": 1
+    "warning": 2,
+    "missing": 3
   }
 }
