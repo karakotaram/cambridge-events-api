@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-07T19:10:08.777070",
-  "total_events": 5898,
+  "timestamp": "2026-12-08T18:14:09.283975",
+  "total_events": 5904,
   "total_sources": 99,
   "history_runs": 6,
   "alerts": [
     {
-      "source": "Harvard Book Store",
-      "severity": "WARNING",
-      "current": 12,
-      "average": 25.3,
-      "message": "12 events vs avg 25 (47%)"
-    },
-    {
-      "source": "Harvard Museums of Science & Culture",
+      "source": "Cambridge Center for Adult Education",
       "severity": "WARNING",
       "current": 1,
-      "average": 2.2,
-      "message": "1 events vs avg 2 (46%)"
+      "average": 3.0,
+      "message": "1 events vs avg 3 (33%)"
+    },
+    {
+      "source": "Cambridge Society for Early Music",
+      "severity": "MISSING",
+      "current": 0,
+      "average": 2.0,
+      "message": "Source disappeared from data (avg: 2)"
     },
     {
       "source": "Central Square BID",
@@ -32,19 +32,12 @@
       "current": 0,
       "average": 1.0,
       "message": "Source disappeared from data (avg: 1)"
-    },
-    {
-      "source": "Cambridge Society for Early Music",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 2.0,
-      "message": "Source disappeared from data (avg: 2)"
     }
   ],
   "diagnosis": null,
   "summary": {
     "critical": 0,
-    "warning": 2,
+    "warning": 1,
     "missing": 3
   }
 }
