@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-08T18:14:09.283975",
-  "total_events": 5904,
+  "timestamp": "2026-12-09T20:41:36.136467",
+  "total_events": 5874,
   "total_sources": 99,
   "history_runs": 6,
   "alerts": [
@@ -9,8 +9,8 @@
       "source": "Cambridge Center for Adult Education",
       "severity": "WARNING",
       "current": 1,
-      "average": 3.0,
-      "message": "1 events vs avg 3 (33%)"
+      "average": 2.3,
+      "message": "1 events vs avg 2 (43%)"
     },
     {
       "source": "Cambridge Society for Early Music",
@@ -18,6 +18,13 @@
       "current": 0,
       "average": 2.0,
       "message": "Source disappeared from data (avg: 2)"
+    },
+    {
+      "source": "Black History in Action",
+      "severity": "MISSING",
+      "current": 0,
+      "average": 1.0,
+      "message": "Source disappeared from data (avg: 1)"
     },
     {
       "source": "Central Square BID",
@@ -38,6 +45,6 @@
   "summary": {
     "critical": 0,
     "warning": 1,
-    "missing": 3
+    "missing": 4
   }
 }
