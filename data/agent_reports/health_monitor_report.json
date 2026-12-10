@@ -1,23 +1,16 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-09T20:41:36.136467",
-  "total_events": 5874,
-  "total_sources": 99,
+  "timestamp": "2026-12-10T22:29:14.913949",
+  "total_events": 5923,
+  "total_sources": 101,
   "history_runs": 6,
   "alerts": [
     {
-      "source": "Cambridge Center for Adult Education",
-      "severity": "WARNING",
-      "current": 1,
-      "average": 2.3,
-      "message": "1 events vs avg 2 (43%)"
-    },
-    {
-      "source": "Cambridge Society for Early Music",
+      "source": "Brickbottom Gallery",
       "severity": "MISSING",
       "current": 0,
-      "average": 2.0,
-      "message": "Source disappeared from data (avg: 2)"
+      "average": 1.0,
+      "message": "Source disappeared from data (avg: 1)"
     },
     {
       "source": "Black History in Action",
@@ -27,24 +20,17 @@
       "message": "Source disappeared from data (avg: 1)"
     },
     {
-      "source": "Central Square BID",
+      "source": "Cambridge Society for Early Music",
       "severity": "MISSING",
       "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    },
-    {
-      "source": "Brickbottom Gallery",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
+      "average": 2.0,
+      "message": "Source disappeared from data (avg: 2)"
     }
   ],
   "diagnosis": null,
   "summary": {
     "critical": 0,
-    "warning": 1,
-    "missing": 4
+    "warning": 0,
+    "missing": 3
   }
 }
