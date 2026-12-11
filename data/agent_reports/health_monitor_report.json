@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-10T22:29:14.913949",
-  "total_events": 5923,
-  "total_sources": 101,
+  "timestamp": "2026-12-11T23:20:33.413189",
+  "total_events": 5936,
+  "total_sources": 102,
   "history_runs": 6,
   "alerts": [
     {
