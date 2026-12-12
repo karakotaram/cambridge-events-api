@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-11T23:20:33.413189",
-  "total_events": 5936,
-  "total_sources": 102,
+  "timestamp": "2026-12-12T22:05:01.488652",
+  "total_events": 5938,
+  "total_sources": 101,
   "history_runs": 6,
   "alerts": [
     {
-      "source": "Brickbottom Gallery",
+      "source": "Central Square BID",
       "severity": "MISSING",
       "current": 0,
       "average": 1.0,
@@ -18,19 +18,12 @@
       "current": 0,
       "average": 1.0,
       "message": "Source disappeared from data (avg: 1)"
-    },
-    {
-      "source": "Cambridge Society for Early Music",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 2.0,
-      "message": "Source disappeared from data (avg: 2)"
     }
   ],
   "diagnosis": null,
   "summary": {
     "critical": 0,
     "warning": 0,
-    "missing": 3
+    "missing": 2
   }
 }
