@@ -1,12 +1,19 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-12T22:05:01.488652",
-  "total_events": 5938,
+  "timestamp": "2026-12-13T21:23:55.859756",
+  "total_events": 5689,
   "total_sources": 101,
   "history_runs": 6,
   "alerts": [
     {
-      "source": "Central Square BID",
+      "source": "Lamplighter Brewing",
+      "severity": "WARNING",
+      "current": 2,
+      "average": 21.2,
+      "message": "2 events vs avg 21 (9%)"
+    },
+    {
+      "source": "Harvard Museums of Science & Culture",
       "severity": "MISSING",
       "current": 0,
       "average": 1.0,
@@ -23,7 +30,7 @@
   "diagnosis": null,
   "summary": {
     "critical": 0,
-    "warning": 0,
+    "warning": 1,
     "missing": 2
   }
 }
