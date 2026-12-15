@@ -14,21 +14,6 @@
         "null_venue_rate": 0.0,
         "latest_start": "2026-11-27",
         "earliest_start": "2026-11-13",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
-      {
-        "source": "Boston Swing Central",
-        "events": 4,
-        "date_span_days": 15,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": null,
-        "median_description_len": 1111,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-27",
-        "earliest_start": "2026-11-13",
         "run_id": "2026-11-15T13-49-09Z"
       },
       {
@@ -450,24 +435,24 @@
         "latest_start": "2027-01-01",
         "earliest_start": "2026-12-11",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Boston Swing Central",
+        "events": 2,
+        "date_span_days": 15,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 1405,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-01",
+        "earliest_start": "2026-12-18",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "BostonShows.org": [
-      {
-        "source": "BostonShows.org",
-        "events": 948,
-        "date_span_days": 261,
-        "max_events_one_day": 34,
-        "max_events_one_timestamp": 8,
-        "distinct_titles_ratio": 0.6013,
-        "distinct_venues": 45,
-        "distinct_images_ratio": null,
-        "median_description_len": 66,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-07-31",
-        "earliest_start": "2026-11-13",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "BostonShows.org",
         "events": 955,
@@ -902,24 +887,24 @@
         "latest_start": "2027-07-31",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "BostonShows.org",
+        "events": 484,
+        "date_span_days": 230,
+        "max_events_one_day": 17,
+        "max_events_one_timestamp": 4,
+        "distinct_titles_ratio": 0.5393,
+        "distinct_venues": 36,
+        "distinct_images_ratio": null,
+        "median_description_len": 69,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-07-31",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Brattle Theatre": [
-      {
-        "source": "Brattle Theatre",
-        "events": 81,
-        "date_span_days": 27,
-        "max_events_one_day": 5,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.5309,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.4321,
-        "median_description_len": 49,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-10",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Brattle Theatre",
         "events": 77,
@@ -1354,24 +1339,24 @@
         "latest_start": "2027-01-07",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Brattle Theatre",
+        "events": 67,
+        "date_span_days": 25,
+        "max_events_one_day": 5,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.4776,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.4776,
+        "median_description_len": 73,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-07",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "First Parish in Cambridge": [
-      {
-        "source": "First Parish in Cambridge",
-        "events": 1,
-        "date_span_days": 1,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 355,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-15",
-        "earliest_start": "2026-11-15",
-        "run_id": "2026-11-12T15-00-07Z"
-      },
       {
         "source": "First Parish in Cambridge",
         "events": 1,
@@ -1806,24 +1791,24 @@
         "latest_start": "2026-12-20",
         "earliest_start": "2026-12-20",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "First Parish in Cambridge",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 158,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-20",
+        "earliest_start": "2026-12-20",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Art Museums": [
-      {
-        "source": "Harvard Art Museums",
-        "events": 59,
-        "date_span_days": 223,
-        "max_events_one_day": 4,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.6102,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 889,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-06-24",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Harvard Art Museums",
         "events": 56,
@@ -2258,24 +2243,24 @@
         "latest_start": "2027-07-13",
         "earliest_start": "2026-12-15",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard Art Museums",
+        "events": 26,
+        "date_span_days": 211,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5385,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 842,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-07-13",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Lamplighter Brewing": [
-      {
-        "source": "Lamplighter Brewing",
-        "events": 15,
-        "date_span_days": 29,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.9333,
-        "distinct_venues": 2,
-        "distinct_images_ratio": 0.8667,
-        "median_description_len": 821,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-12",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Lamplighter Brewing",
         "events": 13,
@@ -2710,24 +2695,24 @@
         "latest_start": "2026-12-31",
         "earliest_start": "2026-12-31",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Lamplighter Brewing",
+        "events": 16,
+        "date_span_days": 35,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.8125,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.75,
+        "median_description_len": 916,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-09",
+        "earliest_start": "2026-12-06",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Multicultural Arts Center": [
-      {
-        "source": "Multicultural Arts Center",
-        "events": 5,
-        "date_span_days": 189,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 1523,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-20",
-        "earliest_start": "2026-11-13",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Multicultural Arts Center",
         "events": 5,
@@ -3162,24 +3147,24 @@
         "latest_start": "2027-05-20",
         "earliest_start": "2026-12-04",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Multicultural Arts Center",
+        "events": 4,
+        "date_span_days": 168,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 1666,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-20",
+        "earliest_start": "2026-12-04",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Rockwell": [
-      {
-        "source": "The Rockwell",
-        "events": 131,
-        "date_span_days": 367,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.374,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.3692,
-        "median_description_len": 995,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-11-15",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Rockwell",
         "events": 129,
@@ -3614,24 +3599,24 @@
         "latest_start": "2027-05-21",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Rockwell",
+        "events": 69,
+        "date_span_days": 158,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.6377,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.6269,
+        "median_description_len": 1883,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-21",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "User Submitted": [
-      {
-        "source": "User Submitted",
-        "events": 383,
-        "date_span_days": 679,
-        "max_events_one_day": 8,
-        "max_events_one_timestamp": 3,
-        "distinct_titles_ratio": 0.8773,
-        "distinct_venues": 184,
-        "distinct_images_ratio": 0.8289,
-        "median_description_len": 597,
-        "null_venue_rate": 0.0809,
-        "latest_start": "2027-11-17",
-        "earliest_start": "2026-01-08",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "User Submitted",
         "events": 383,
@@ -4066,24 +4051,24 @@
         "latest_start": "2027-11-17",
         "earliest_start": "2026-01-08",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "User Submitted",
+        "events": 413,
+        "date_span_days": 679,
+        "max_events_one_day": 8,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.8765,
+        "distinct_venues": 201,
+        "distinct_images_ratio": 0.8333,
+        "median_description_len": 597,
+        "null_venue_rate": 0.0872,
+        "latest_start": "2027-11-17",
+        "earliest_start": "2026-01-08",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "City of Cambridge": [
-      {
-        "source": "City of Cambridge",
-        "events": 963,
-        "date_span_days": 62,
-        "max_events_one_day": 52,
-        "max_events_one_timestamp": 8,
-        "distinct_titles_ratio": 0.3084,
-        "distinct_venues": 39,
-        "distinct_images_ratio": 0.7207,
-        "median_description_len": 201,
-        "null_venue_rate": 0.0467,
-        "latest_start": "2027-01-08",
-        "earliest_start": "2026-11-08",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "City of Cambridge",
         "events": 857,
@@ -4518,24 +4503,24 @@
         "latest_start": "2027-02-12",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "City of Cambridge",
+        "events": 687,
+        "date_span_days": 62,
+        "max_events_one_day": 39,
+        "max_events_one_timestamp": 7,
+        "distinct_titles_ratio": 0.3421,
+        "distinct_venues": 31,
+        "distinct_images_ratio": 0.8006,
+        "median_description_len": 274,
+        "null_venue_rate": 0.0393,
+        "latest_start": "2027-02-12",
+        "earliest_start": "2026-12-13",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Grolier Poetry Book Shop": [
-      {
-        "source": "Grolier Poetry Book Shop",
-        "events": 7,
-        "date_span_days": 99,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 189,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-02-24",
-        "earliest_start": "2026-11-18",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Grolier Poetry Book Shop",
         "events": 7,
@@ -4970,24 +4955,24 @@
         "latest_start": "2027-02-25",
         "earliest_start": "2026-12-10",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Grolier Poetry Book Shop",
+        "events": 10,
+        "date_span_days": 71,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 176,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-25",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Square": [
-      {
-        "source": "Harvard Square",
-        "events": 206,
-        "date_span_days": 61,
-        "max_events_one_day": 10,
-        "max_events_one_timestamp": 3,
-        "distinct_titles_ratio": 0.4903,
-        "distinct_venues": 30,
-        "distinct_images_ratio": 0.4585,
-        "median_description_len": 488,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-01-13",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Harvard Square",
         "events": 199,
@@ -5422,6 +5407,21 @@
         "latest_start": "2027-02-11",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard Square",
+        "events": 148,
+        "date_span_days": 60,
+        "max_events_one_day": 7,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.2973,
+        "distinct_venues": 18,
+        "distinct_images_ratio": 0.277,
+        "median_description_len": 417,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-13",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard-Radcliffe Dramatic Club": [
@@ -5438,21 +5438,6 @@
         "null_venue_rate": 0.0,
         "latest_start": "2026-12-06",
         "earliest_start": "2026-11-01",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
-      {
-        "source": "Harvard-Radcliffe Dramatic Club",
-        "events": 26,
-        "date_span_days": 36,
-        "max_events_one_day": 4,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.1923,
-        "distinct_venues": 1,
-        "distinct_images_ratio": null,
-        "median_description_len": 67,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-06",
-        "earliest_start": "2026-11-01",
         "run_id": "2026-11-15T13-49-09Z"
       },
       {
@@ -5874,6 +5859,21 @@
         "latest_start": "2026-12-06",
         "earliest_start": "2026-12-03",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard-Radcliffe Dramatic Club",
+        "events": 9,
+        "date_span_days": 4,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.2222,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 71,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-06",
+        "earliest_start": "2026-12-03",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Longfellow House": [
@@ -5890,21 +5890,6 @@
         "null_venue_rate": 0.0,
         "latest_start": "2026-12-11",
         "earliest_start": "2026-12-11",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
-      {
-        "source": "Longfellow House",
-        "events": 1,
-        "date_span_days": 1,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 1175,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-11",
-        "earliest_start": "2026-12-11",
         "run_id": "2026-11-15T13-49-09Z"
       },
       {
@@ -6326,6 +6311,21 @@
         "latest_start": "2027-01-28",
         "earliest_start": "2027-01-28",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Longfellow House",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 1038,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-28",
+        "earliest_start": "2027-01-28",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Regent Theatre": [
@@ -6342,21 +6342,6 @@
         "null_venue_rate": 0.0,
         "latest_start": "2027-05-07",
         "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
-      {
-        "source": "Regent Theatre",
-        "events": 16,
-        "date_span_days": 175,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.875,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.875,
-        "median_description_len": 64,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-07",
-        "earliest_start": "2026-11-14",
         "run_id": "2026-11-15T13-49-09Z"
       },
       {
@@ -6778,24 +6763,24 @@
         "latest_start": "2027-05-07",
         "earliest_start": "2026-12-09",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Regent Theatre",
+        "events": 14,
+        "date_span_days": 141,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.7857,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.7857,
+        "median_description_len": 73,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-07",
+        "earliest_start": "2026-12-18",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Dance Complex": [
-      {
-        "source": "The Dance Complex",
-        "events": 810,
-        "date_span_days": 61,
-        "max_events_one_day": 21,
-        "max_events_one_timestamp": 4,
-        "distinct_titles_ratio": 0.1148,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.0877,
-        "median_description_len": 1999,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-01-13",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Dance Complex",
         "events": 801,
@@ -7230,24 +7215,24 @@
         "latest_start": "2027-02-11",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Dance Complex",
+        "events": 647,
+        "date_span_days": 61,
+        "max_events_one_day": 22,
+        "max_events_one_timestamp": 4,
+        "distinct_titles_ratio": 0.1468,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.1128,
+        "median_description_len": 2000,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-13",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Theatre at First": [
-      {
-        "source": "Theatre at First",
-        "events": 2,
-        "date_span_days": 3,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.5,
-        "distinct_venues": 1,
-        "distinct_images_ratio": null,
-        "median_description_len": 74,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-17",
-        "earliest_start": "2026-11-15",
-        "run_id": "2026-11-09T15-57-20Z"
-      },
       {
         "source": "Theatre at First",
         "events": 2,
@@ -7682,24 +7667,24 @@
         "latest_start": "2027-03-20",
         "earliest_start": "2027-03-05",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Theatre at First",
+        "events": 7,
+        "date_span_days": 57,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.2857,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 65,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-20",
+        "earliest_start": "2027-01-23",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Skip the Small Talk": [
-      {
-        "source": "Skip the Small Talk",
-        "events": 27,
-        "date_span_days": 124,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.4815,
-        "distinct_venues": 8,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 2000,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-02-17",
-        "earliest_start": "2026-10-17",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Skip the Small Talk",
         "events": 27,
@@ -8134,24 +8119,24 @@
         "latest_start": "2027-02-17",
         "earliest_start": "2026-11-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Skip the Small Talk",
+        "events": 20,
+        "date_span_days": 96,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5,
+        "distinct_venues": 6,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 2000,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-19",
+        "earliest_start": "2026-11-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "City of Somerville": [
-      {
-        "source": "City of Somerville",
-        "events": 230,
-        "date_span_days": 222,
-        "max_events_one_day": 19,
-        "max_events_one_timestamp": 3,
-        "distinct_titles_ratio": 0.4043,
-        "distinct_venues": 22,
-        "distinct_images_ratio": 0.2174,
-        "median_description_len": 338,
-        "null_venue_rate": 0.2478,
-        "latest_start": "2027-06-23",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "City of Somerville",
         "events": 232,
@@ -8586,24 +8571,24 @@
         "latest_start": "2027-06-23",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "City of Somerville",
+        "events": 132,
+        "date_span_days": 192,
+        "max_events_one_day": 20,
+        "max_events_one_timestamp": 6,
+        "distinct_titles_ratio": 0.5909,
+        "distinct_venues": 24,
+        "distinct_images_ratio": 0.3333,
+        "median_description_len": 357,
+        "null_venue_rate": 0.2803,
+        "latest_start": "2027-06-23",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Somerville Public Library": [
-      {
-        "source": "Somerville Public Library",
-        "events": 527,
-        "date_span_days": 181,
-        "max_events_one_day": 12,
-        "max_events_one_timestamp": 3,
-        "distinct_titles_ratio": 0.2808,
-        "distinct_venues": 7,
-        "distinct_images_ratio": 0.2505,
-        "median_description_len": 275,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-04-30",
-        "earliest_start": "2026-11-01",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Somerville Public Library",
         "events": 528,
@@ -9038,24 +9023,24 @@
         "latest_start": "2027-05-28",
         "earliest_start": "2026-12-01",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Somerville Public Library",
+        "events": 440,
+        "date_span_days": 179,
+        "max_events_one_day": 12,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.2659,
+        "distinct_venues": 7,
+        "distinct_images_ratio": 0.2526,
+        "median_description_len": 272,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-28",
+        "earliest_start": "2026-12-01",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Aeronaut Brewing": [
-      {
-        "source": "Aeronaut Brewing",
-        "events": 9,
-        "date_span_days": 22,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 150,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-02",
-        "earliest_start": "2026-11-11",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Aeronaut Brewing",
         "events": 9,
@@ -9490,24 +9475,24 @@
         "latest_start": "2026-12-21",
         "earliest_start": "2026-12-07",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Aeronaut Brewing",
+        "events": 6,
+        "date_span_days": 24,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.8333,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 102,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-06",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "American Repertory Theater": [
-      {
-        "source": "American Repertory Theater",
-        "events": 114,
-        "date_span_days": 232,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.0263,
-        "distinct_venues": 3,
-        "distinct_images_ratio": 0.0263,
-        "median_description_len": 171,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-07-03",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "American Repertory Theater",
         "events": 112,
@@ -9942,24 +9927,24 @@
         "latest_start": "2027-07-03",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "American Repertory Theater",
+        "events": 84,
+        "date_span_days": 201,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.0238,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.0238,
+        "median_description_len": 125,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-07-03",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Arts at the Armory": [
-      {
-        "source": "Arts at the Armory",
-        "events": 107,
-        "date_span_days": 319,
-        "max_events_one_day": 5,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.4393,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.4206,
-        "median_description_len": 114,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-09-28",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Arts at the Armory",
         "events": 104,
@@ -10394,24 +10379,24 @@
         "latest_start": "2027-12-16",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Arts at the Armory",
+        "events": 123,
+        "date_span_days": 365,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.252,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.2439,
+        "median_description_len": 114,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-12-16",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Central Square Theater": [
-      {
-        "source": "Central Square Theater",
-        "events": 105,
-        "date_span_days": 239,
-        "max_events_one_day": 4,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.1905,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.04,
-        "median_description_len": 656,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-06-27",
-        "earliest_start": "2026-11-01",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Central Square Theater",
         "events": 105,
@@ -10846,24 +10831,24 @@
         "latest_start": "2027-06-27",
         "earliest_start": "2027-02-04",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Central Square Theater",
+        "events": 81,
+        "date_span_days": 144,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.1481,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.037,
+        "median_description_len": 656,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-06-27",
+        "earliest_start": "2027-02-04",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Athletics": [
-      {
-        "source": "Harvard Athletics",
-        "events": 48,
-        "date_span_days": 70,
-        "max_events_one_day": 7,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.9583,
-        "distinct_venues": 4,
-        "distinct_images_ratio": null,
-        "median_description_len": 84,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-01-22",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Harvard Athletics",
         "events": 42,
@@ -11298,24 +11283,24 @@
         "latest_start": "2027-02-20",
         "earliest_start": "2026-12-20",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard Athletics",
+        "events": 66,
+        "date_span_days": 64,
+        "max_events_one_day": 7,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.9848,
+        "distinct_venues": 4,
+        "distinct_images_ratio": null,
+        "median_description_len": 82,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-21",
+        "earliest_start": "2026-12-20",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Book Store": [
-      {
-        "source": "Harvard Book Store",
-        "events": 27,
-        "date_span_days": 30,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 7,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 89,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-30",
-        "earliest_start": "2026-11-01",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Harvard Book Store",
         "events": 27,
@@ -11750,24 +11735,24 @@
         "latest_start": "2026-12-12",
         "earliest_start": "2026-12-01",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard Book Store",
+        "events": 12,
+        "date_span_days": 12,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 5,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 109,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-12",
+        "earliest_start": "2026-12-01",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard GSD": [
-      {
-        "source": "Harvard GSD",
-        "events": 9,
-        "date_span_days": 26,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.8889,
-        "distinct_venues": 2,
-        "distinct_images_ratio": 0.8889,
-        "median_description_len": 1362,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-23",
-        "earliest_start": "2026-10-29",
-        "run_id": "2026-10-28T12-37-28Z"
-      },
       {
         "source": "Harvard GSD",
         "events": 8,
@@ -12202,24 +12187,24 @@
         "latest_start": "2027-04-24",
         "earliest_start": "2027-04-23",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard GSD",
+        "events": 2,
+        "date_span_days": 2,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5,
+        "median_description_len": 1419,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-24",
+        "earliest_start": "2027-04-23",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Longy School of Music": [
-      {
-        "source": "Longy School of Music",
-        "events": 44,
-        "date_span_days": 176,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.8864,
-        "distinct_venues": 6,
-        "distinct_images_ratio": 0.3409,
-        "median_description_len": 1362,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-08",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Longy School of Music",
         "events": 43,
@@ -12654,24 +12639,24 @@
         "latest_start": "2027-05-08",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Longy School of Music",
+        "events": 29,
+        "date_span_days": 145,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.931,
+        "distinct_venues": 5,
+        "distinct_images_ratio": 0.5,
+        "median_description_len": 1362,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-08",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MIT Events": [
-      {
-        "source": "MIT Events",
-        "events": 76,
-        "date_span_days": 57,
-        "max_events_one_day": 8,
-        "max_events_one_timestamp": 3,
-        "distinct_titles_ratio": 0.7237,
-        "distinct_venues": 46,
-        "distinct_images_ratio": 0.8816,
-        "median_description_len": 604,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-01-09",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "MIT Events",
         "events": 74,
@@ -13106,24 +13091,24 @@
         "latest_start": "2027-02-06",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MIT Events",
+        "events": 49,
+        "date_span_days": 58,
+        "max_events_one_day": 4,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.5306,
+        "distinct_venues": 21,
+        "distinct_images_ratio": 0.5102,
+        "median_description_len": 761,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-11",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MIT Music & Theater": [
-      {
-        "source": "MIT Music & Theater",
-        "events": 35,
-        "date_span_days": 213,
-        "max_events_one_day": 4,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.8571,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.7714,
-        "median_description_len": 127,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-15",
-        "earliest_start": "2026-10-15",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "MIT Music & Theater",
         "events": 34,
@@ -13558,24 +13543,24 @@
         "latest_start": "2027-05-15",
         "earliest_start": "2026-11-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MIT Music & Theater",
+        "events": 36,
+        "date_span_days": 182,
+        "max_events_one_day": 4,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.7222,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5833,
+        "median_description_len": 74,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-15",
+        "earliest_start": "2026-11-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MIT Open Space": [
-      {
-        "source": "MIT Open Space",
-        "events": 13,
-        "date_span_days": 118,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 2,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 304,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-03-30",
-        "earliest_start": "2026-12-03",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "MIT Open Space",
         "events": 13,
@@ -14010,24 +13995,24 @@
         "latest_start": "2027-03-30",
         "earliest_start": "2027-01-12",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MIT Open Space",
+        "events": 6,
+        "date_span_days": 78,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 600,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-30",
+        "earliest_start": "2027-01-12",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Mount Auburn Cemetery": [
-      {
-        "source": "Mount Auburn Cemetery",
-        "events": 16,
-        "date_span_days": 329,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.4375,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.4375,
-        "median_description_len": 2000,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-10-08",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Mount Auburn Cemetery",
         "events": 14,
@@ -14462,24 +14447,24 @@
         "latest_start": "2027-10-08",
         "earliest_start": "2027-01-09",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Mount Auburn Cemetery",
+        "events": 15,
+        "date_span_days": 273,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.4,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.4667,
+        "median_description_len": 2000,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-10-08",
+        "earliest_start": "2027-01-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Museum of Science": [
-      {
-        "source": "Museum of Science",
-        "events": 4,
-        "date_span_days": 9,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 223,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-22",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Museum of Science",
         "events": 4,
@@ -14914,24 +14899,24 @@
         "latest_start": "2027-03-06",
         "earliest_start": "2026-12-30",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Museum of Science",
+        "events": 2,
+        "date_span_days": 67,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 253,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-06",
+        "earliest_start": "2026-12-30",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Porter Square Books": [
-      {
-        "source": "Porter Square Books",
-        "events": 29,
-        "date_span_days": 28,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 2,
-        "distinct_titles_ratio": 0.931,
-        "distinct_venues": 3,
-        "distinct_images_ratio": 0.9167,
-        "median_description_len": 115,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-11-28",
-        "earliest_start": "2026-11-01",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Porter Square Books",
         "events": 29,
@@ -15366,24 +15351,24 @@
         "latest_start": "2026-11-28",
         "earliest_start": "2026-11-01",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Porter Square Books",
+        "events": 30,
+        "date_span_days": 28,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.9333,
+        "distinct_venues": 3,
+        "distinct_images_ratio": 0.92,
+        "median_description_len": 119,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-11-28",
+        "earliest_start": "2026-11-01",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Portico Brewing": [
-      {
-        "source": "Portico Brewing",
-        "events": 12,
-        "date_span_days": 44,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.3333,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.3333,
-        "median_description_len": 350,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-31",
-        "earliest_start": "2026-11-18",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Portico Brewing",
         "events": 12,
@@ -15818,24 +15803,24 @@
         "latest_start": "2026-12-31",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Portico Brewing",
+        "events": 5,
+        "date_span_days": 16,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.8,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.8,
+        "median_description_len": 350,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-31",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Sanders Theatre": [
-      {
-        "source": "Sanders Theatre",
-        "events": 20,
-        "date_span_days": 191,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": null,
-        "median_description_len": 132,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-23",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Sanders Theatre",
         "events": 19,
@@ -16270,24 +16255,24 @@
         "latest_start": "2027-06-12",
         "earliest_start": "2026-12-11",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Sanders Theatre",
+        "events": 15,
+        "date_span_days": 184,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 132,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-06-12",
+        "earliest_start": "2026-12-11",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Somerville Theatre": [
-      {
-        "source": "Somerville Theatre",
-        "events": 30,
-        "date_span_days": 154,
-        "max_events_one_day": 2,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.4,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.4,
-        "median_description_len": 234,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-04-16",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Somerville Theatre",
         "events": 29,
@@ -16722,24 +16707,24 @@
         "latest_start": "2027-04-16",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Somerville Theatre",
+        "events": 23,
+        "date_span_days": 122,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5217,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5217,
+        "median_description_len": 234,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-16",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Comedy Studio": [
-      {
-        "source": "The Comedy Studio",
-        "events": 144,
-        "date_span_days": 190,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.5278,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.4722,
-        "median_description_len": 897,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-22",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Comedy Studio",
         "events": 142,
@@ -17174,24 +17159,24 @@
         "latest_start": "2027-09-18",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Comedy Studio",
+        "events": 131,
+        "date_span_days": 278,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5191,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5115,
+        "median_description_len": 897,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-09-18",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Lily Pad": [
-      {
-        "source": "The Lily Pad",
-        "events": 124,
-        "date_span_days": 118,
-        "max_events_one_day": 4,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.3065,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.3387,
-        "median_description_len": 861,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-03-11",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Lily Pad",
         "events": 122,
@@ -17626,24 +17611,24 @@
         "latest_start": "2027-03-23",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Lily Pad",
+        "events": 90,
+        "date_span_days": 100,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.3333,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.3889,
+        "median_description_len": 861,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-23",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Mad Monkfish": [
-      {
-        "source": "The Mad Monkfish",
-        "events": 48,
-        "date_span_days": 48,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.6875,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.625,
-        "median_description_len": 93,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-31",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Mad Monkfish",
         "events": 45,
@@ -18078,24 +18063,24 @@
         "latest_start": "2026-12-31",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Mad Monkfish",
+        "events": 18,
+        "date_span_days": 16,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.8889,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.8889,
+        "median_description_len": 93,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-31",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Middle East": [
-      {
-        "source": "The Middle East",
-        "events": 162,
-        "date_span_days": 236,
-        "max_events_one_day": 6,
-        "max_events_one_timestamp": 3,
-        "distinct_titles_ratio": 0.858,
-        "distinct_venues": 5,
-        "distinct_images_ratio": 0.9136,
-        "median_description_len": 98,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-07-07",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Middle East",
         "events": 158,
@@ -18530,24 +18515,24 @@
         "latest_start": "2027-07-07",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Middle East",
+        "events": 128,
+        "date_span_days": 205,
+        "max_events_one_day": 5,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.9219,
+        "distinct_venues": 5,
+        "distinct_images_ratio": 0.9688,
+        "median_description_len": 100,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-07-07",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Sinclair": [
-      {
-        "source": "The Sinclair",
-        "events": 66,
-        "date_span_days": 190,
-        "max_events_one_day": 1,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 1.0,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 1.0,
-        "median_description_len": 64,
-        "null_venue_rate": 0.0,
-        "latest_start": "2027-05-22",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "The Sinclair",
         "events": 65,
@@ -18982,24 +18967,24 @@
         "latest_start": "2027-06-18",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Sinclair",
+        "events": 74,
+        "date_span_days": 184,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.9865,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 61,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-06-18",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Film Archive": [
-      {
-        "source": "Harvard Film Archive",
-        "events": 20,
-        "date_span_days": 31,
-        "max_events_one_day": 3,
-        "max_events_one_timestamp": 1,
-        "distinct_titles_ratio": 0.95,
-        "distinct_venues": 1,
-        "distinct_images_ratio": 0.95,
-        "median_description_len": 1108,
-        "null_venue_rate": 0.0,
-        "latest_start": "2026-12-14",
-        "earliest_start": "2026-11-14",
-        "run_id": "2026-11-14T13-22-02Z"
-      },
       {
         "source": "Harvard Film Archive",
         "events": 17,
@@ -19434,6 +19419,21 @@
         "latest_start": "2027-05-29",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard Film Archive",
+        "events": 32,
+        "date_span_days": 167,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.6562,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.6562,
+        "median_description_len": 1002,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-29",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "24 Hour Music": [
@@ -19736,6 +19736,21 @@
         "latest_start": "2027-01-31",
         "earliest_start": "2027-01-31",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "24 Hour Music",
+        "events": 4,
+        "date_span_days": 120,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 2000,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-02",
+        "earliest_start": "2027-01-03",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "All She Wrote Books": [
@@ -20143,6 +20158,21 @@
         "latest_start": "2027-03-14",
         "earliest_start": "2027-01-10",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "All She Wrote Books",
+        "events": 7,
+        "date_span_days": 64,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 147,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-14",
+        "earliest_start": "2027-01-10",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "American Classics": [
@@ -20550,6 +20580,21 @@
         "latest_start": "2027-04-16",
         "earliest_start": "2026-11-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "American Classics",
+        "events": 2,
+        "date_span_days": 57,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 228,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-16",
+        "earliest_start": "2027-02-19",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Arrow Street Arts": [
@@ -20957,6 +21002,21 @@
         "latest_start": "2027-04-29",
         "earliest_start": "2026-11-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Arrow Street Arts",
+        "events": 10,
+        "date_span_days": 146,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.9,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.9,
+        "median_description_len": 416,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-29",
+        "earliest_start": "2026-12-05",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Assembly Row": [
@@ -21364,6 +21424,21 @@
         "latest_start": "2026-12-31",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Assembly Row",
+        "events": 9,
+        "date_span_days": 17,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 8,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 573,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-31",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Black History in Action": [
@@ -22103,6 +22178,21 @@
         "latest_start": "2027-05-02",
         "earliest_start": "2026-12-18",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Blue Heron",
+        "events": 10,
+        "date_span_days": 136,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.8,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.8,
+        "median_description_len": 159,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-02",
+        "earliest_start": "2026-12-18",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Blues Union Boston": [
@@ -22510,6 +22600,21 @@
         "latest_start": "2027-02-04",
         "earliest_start": "2026-12-17",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Blues Union Boston",
+        "events": 9,
+        "date_span_days": 57,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.2222,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 302,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-11",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Boston Early Music Festival": [
@@ -22917,6 +23022,21 @@
         "latest_start": "2027-04-25",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Boston Early Music Festival",
+        "events": 3,
+        "date_span_days": 66,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 125,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-25",
+        "earliest_start": "2027-02-19",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Bow Market": [
@@ -23324,6 +23444,21 @@
         "latest_start": "2026-12-31",
         "earliest_start": "2026-11-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Bow Market",
+        "events": 51,
+        "date_span_days": 47,
+        "max_events_one_day": 5,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.9608,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.98,
+        "median_description_len": 644,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-31",
+        "earliest_start": "2026-11-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Brickbottom Gallery": [
@@ -24033,6 +24168,21 @@
         "latest_start": "2026-12-17",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Caf\u00e9 Zing",
+        "events": 2,
+        "date_span_days": 2,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 2000,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-17",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Cambridge Art Association": [
@@ -24440,6 +24590,21 @@
         "latest_start": "2027-03-01",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Cambridge Art Association",
+        "events": 4,
+        "date_span_days": 54,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 2,
+        "distinct_images_ratio": null,
+        "median_description_len": 1921,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-01",
+        "earliest_start": "2027-01-07",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Cambridge Center for Adult Education": [
@@ -24847,6 +25012,21 @@
         "latest_start": "2027-01-08",
         "earliest_start": "2027-01-08",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Cambridge Center for Adult Education",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 904,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-08",
+        "earliest_start": "2027-01-08",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Cambridge Foundry": [
@@ -25254,6 +25434,21 @@
         "latest_start": "2027-04-04",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Cambridge Foundry",
+        "events": 58,
+        "date_span_days": 112,
+        "max_events_one_day": 4,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.4655,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 148,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-04",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Cambridge KiOSK": [
@@ -25980,6 +26175,21 @@
         "latest_start": "2027-04-11",
         "earliest_start": "2027-04-11",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Cambridge Symphony Orchestra",
+        "events": 2,
+        "date_span_days": 1,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 193,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-11",
+        "earliest_start": "2027-04-11",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "CambridgeSide": [
@@ -26387,6 +26597,21 @@
         "latest_start": "2026-12-17",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "CambridgeSide",
+        "events": 3,
+        "date_span_days": 2,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 433,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-17",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Canal District Kendall": [
@@ -26794,6 +27019,21 @@
         "latest_start": "2027-03-24",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Canal District Kendall",
+        "events": 7,
+        "date_span_days": 71,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.5714,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.2857,
+        "median_description_len": 501,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-24",
+        "earliest_start": "2027-01-13",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Central Square BID": [
@@ -27443,6 +27683,21 @@
         "latest_start": "2027-03-31",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Club Passim",
+        "events": 70,
+        "date_span_days": 107,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.6857,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.6857,
+        "median_description_len": 86,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-31",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Dave Bryant Third Thursdays": [
@@ -27610,6 +27865,21 @@
         "latest_start": "2026-12-17",
         "earliest_start": "2026-12-17",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Dave Bryant Third Thursdays",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 355,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-17",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Earthwise Aware": [
@@ -28017,6 +28287,21 @@
         "latest_start": "2027-11-13",
         "earliest_start": "2027-01-09",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Earthwise Aware",
+        "events": 12,
+        "date_span_days": 337,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.0833,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5,
+        "median_description_len": 104,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-12-11",
+        "earliest_start": "2027-01-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Gallery 263": [
@@ -28606,6 +28891,21 @@
         "latest_start": "2027-06-24",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Global Arts Live",
+        "events": 59,
+        "date_span_days": 167,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.7797,
+        "distinct_venues": 3,
+        "distinct_images_ratio": 0.7797,
+        "median_description_len": 144,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-06-24",
+        "earliest_start": "2027-01-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Goofs Comedy Club": [
@@ -29013,6 +29313,21 @@
         "latest_start": "2027-03-20",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Goofs Comedy Club",
+        "events": 101,
+        "date_span_days": 95,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.1782,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.197,
+        "median_description_len": 136,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-20",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Green Cambridge": [
@@ -29420,6 +29735,21 @@
         "latest_start": "2026-11-16",
         "earliest_start": "2026-11-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Green Cambridge",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 59,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-11-16",
+        "earliest_start": "2026-11-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Gazette": [
@@ -29827,6 +30157,21 @@
         "latest_start": "2027-02-08",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard Gazette",
+        "events": 58,
+        "date_span_days": 57,
+        "max_events_one_day": 5,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.2069,
+        "distinct_venues": 8,
+        "distinct_images_ratio": 0.4483,
+        "median_description_len": 838,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-08",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Harvard Museums of Science & Culture": [
@@ -30626,6 +30971,21 @@
         "latest_start": "2027-04-24",
         "earliest_start": "2026-11-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Harvard-Radcliffe Orchestra",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 83,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-24",
+        "earliest_start": "2027-04-24",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Have to Dance": [
@@ -31033,6 +31393,21 @@
         "latest_start": "2027-04-13",
         "earliest_start": "2026-12-12",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Have to Dance",
+        "events": 3,
+        "date_span_days": 123,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 169,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-13",
+        "earliest_start": "2026-12-12",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Hub Comics": [
@@ -31440,6 +31815,21 @@
         "latest_start": "2026-12-09",
         "earliest_start": "2026-12-09",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Hub Comics",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 1204,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-09",
+        "earliest_start": "2026-12-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Lizard Lounge": [
@@ -31847,6 +32237,21 @@
         "latest_start": "2027-04-03",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Lizard Lounge",
+        "events": 12,
+        "date_span_days": 109,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.75,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.75,
+        "median_description_len": 1051,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-03",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Lovestruck Books": [
@@ -32254,6 +32659,21 @@
         "latest_start": "2027-04-06",
         "earliest_start": "2027-01-07",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Lovestruck Books",
+        "events": 17,
+        "date_span_days": 91,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.5294,
+        "median_description_len": 107,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-04-06",
+        "earliest_start": "2027-01-06",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Mass Audubon Magazine Beach": [
@@ -32661,6 +33081,21 @@
         "latest_start": "2027-03-25",
         "earliest_start": "2026-12-19",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Mass Audubon Magazine Beach",
+        "events": 9,
+        "date_span_days": 97,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 111,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-25",
+        "earliest_start": "2026-12-19",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "McCarthy's Toad": [
@@ -33068,6 +33503,21 @@
         "latest_start": "2027-02-20",
         "earliest_start": "2026-11-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "McCarthy's Toad",
+        "events": 37,
+        "date_span_days": 99,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.8378,
+        "distinct_venues": 2,
+        "distinct_images_ratio": null,
+        "median_description_len": 551,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-20",
+        "earliest_start": "2026-11-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MetaMovements": [
@@ -33475,6 +33925,21 @@
         "latest_start": "2026-12-16",
         "earliest_start": "2026-11-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MetaMovements",
+        "events": 6,
+        "date_span_days": 31,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.6667,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.6667,
+        "median_description_len": 119,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-16",
+        "earliest_start": "2026-11-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "NESFA": [
@@ -33882,6 +34347,21 @@
         "latest_start": "2027-02-03",
         "earliest_start": "2026-12-15",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "NESFA",
+        "events": 40,
+        "date_span_days": 51,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.275,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 328,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-03",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "New School of Music": [
@@ -34289,6 +34769,21 @@
         "latest_start": "2027-05-05",
         "earliest_start": "2026-11-15",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "New School of Music",
+        "events": 21,
+        "date_span_days": 172,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.381,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.5238,
+        "median_description_len": 54,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-05",
+        "earliest_start": "2026-11-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Non-Event": [
@@ -34803,6 +35298,21 @@
         "latest_start": "2027-02-10",
         "earliest_start": "2026-12-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Pandemonium Books & Games",
+        "events": 139,
+        "date_span_days": 60,
+        "max_events_one_day": 5,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 0.223,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 124,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-12",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Radcliffe Institute": [
@@ -35210,6 +35720,21 @@
         "latest_start": "2027-05-28",
         "earliest_start": "2026-12-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Radcliffe Institute",
+        "events": 13,
+        "date_span_days": 123,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 6,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 179,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-28",
+        "earliest_start": "2027-01-26",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Remnant Brewing": [
@@ -35617,6 +36142,21 @@
         "latest_start": "2027-01-25",
         "earliest_start": "2026-12-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Remnant Brewing",
+        "events": 13,
+        "date_span_days": 43,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.7692,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.4615,
+        "median_description_len": 68,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-25",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Sarasa Ensemble": [
@@ -36024,6 +36564,21 @@
         "latest_start": "2027-05-08",
         "earliest_start": "2026-11-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Sarasa Ensemble",
+        "events": 3,
+        "date_span_days": 120,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 1566,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-08",
+        "earliest_start": "2027-01-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Somerville Bike Kitchen": [
@@ -36431,6 +36986,21 @@
         "latest_start": "2027-01-11",
         "earliest_start": "2026-12-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Somerville Bike Kitchen",
+        "events": 2,
+        "date_span_days": 29,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 302,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-11",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Somerville Museum": [
@@ -36838,6 +37408,21 @@
         "latest_start": "2027-05-16",
         "earliest_start": "2026-12-17",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Somerville Museum",
+        "events": 6,
+        "date_span_days": 151,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 550,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-16",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Somerville Music Spaces": [
@@ -37322,6 +37907,21 @@
         "latest_start": "2027-05-08",
         "earliest_start": "2027-05-08",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Spectrum Singers",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 123,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-08",
+        "earliest_start": "2027-05-08",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Boston Calendar": [
@@ -37729,6 +38329,21 @@
         "latest_start": "2026-12-19",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Boston Calendar",
+        "events": 147,
+        "date_span_days": 7,
+        "max_events_one_day": 26,
+        "max_events_one_timestamp": 6,
+        "distinct_titles_ratio": 0.7007,
+        "distinct_venues": 67,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 640,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-21",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Burren": [
@@ -38136,6 +38751,21 @@
         "latest_start": "2027-03-10",
         "earliest_start": "2026-12-07",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Burren",
+        "events": 129,
+        "date_span_days": 87,
+        "max_events_one_day": 6,
+        "max_events_one_timestamp": 2,
+        "distinct_titles_ratio": 0.4341,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 84,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-03-10",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Cantab Lounge": [
@@ -38543,6 +39173,21 @@
         "latest_start": "2027-08-14",
         "earliest_start": "2026-12-12",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Cantab Lounge",
+        "events": 115,
+        "date_span_days": 244,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.6087,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 0.693,
+        "median_description_len": 71,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-08-14",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "The Jungle": [
@@ -38950,6 +39595,21 @@
         "latest_start": "2026-12-31",
         "earliest_start": "2026-12-12",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "The Jungle",
+        "events": 16,
+        "date_span_days": 17,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.75,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5625,
+        "median_description_len": 221,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-31",
+        "earliest_start": "2026-12-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Union Square Main Streets": [
@@ -39357,6 +40017,21 @@
         "latest_start": "2027-01-31",
         "earliest_start": "2026-11-14",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Union Square Main Streets",
+        "events": 21,
+        "date_span_days": 78,
+        "max_events_one_day": 4,
+        "max_events_one_timestamp": 3,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 12,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 820,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-31",
+        "earliest_start": "2026-11-15",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Woodberry Poetry Room": [
@@ -39764,6 +40439,21 @@
         "latest_start": "2026-11-18",
         "earliest_start": "2026-11-18",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Woodberry Poetry Room",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 2000,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-11-18",
+        "earliest_start": "2026-11-18",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Crystal Ballroom": [
@@ -40156,6 +40846,21 @@
         "latest_start": "2027-04-24",
         "earliest_start": "2026-12-11",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Crystal Ballroom",
+        "events": 29,
+        "date_span_days": 162,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.9655,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.9655,
+        "median_description_len": 108,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-21",
+        "earliest_start": "2026-12-11",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MIT Art, Culture and Technology": [
@@ -40548,6 +41253,21 @@
         "latest_start": "2026-11-16",
         "earliest_start": "2026-11-16",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MIT Art, Culture and Technology",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 867,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-11-16",
+        "earliest_start": "2026-11-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MIT List Visual Arts Center": [
@@ -40940,6 +41660,21 @@
         "latest_start": "2026-12-11",
         "earliest_start": "2026-12-09",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MIT List Visual Arts Center",
+        "events": 3,
+        "date_span_days": 3,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.3333,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.3333,
+        "median_description_len": 646,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-11",
+        "earliest_start": "2026-12-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "MIT Museum": [
@@ -41332,6 +42067,21 @@
         "latest_start": "2027-05-08",
         "earliest_start": "2026-12-04",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "MIT Museum",
+        "events": 18,
+        "date_span_days": 150,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.7222,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 0.5,
+        "median_description_len": 723,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-05-08",
+        "earliest_start": "2026-12-10",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "ManRay": [
@@ -41724,6 +42474,21 @@
         "latest_start": "2027-01-30",
         "earliest_start": "2026-11-30",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "ManRay",
+        "events": 48,
+        "date_span_days": 62,
+        "max_events_one_day": 2,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.3125,
+        "distinct_venues": 1,
+        "distinct_images_ratio": null,
+        "median_description_len": 206,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-30",
+        "earliest_start": "2026-11-30",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "SomArt Space": [
@@ -42116,6 +42881,21 @@
         "latest_start": "2027-01-31",
         "earliest_start": "2026-12-07",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "SomArt Space",
+        "events": 48,
+        "date_span_days": 50,
+        "max_events_one_day": 3,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 0.3125,
+        "distinct_venues": 3,
+        "distinct_images_ratio": 0.3421,
+        "median_description_len": 845,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-01",
+        "earliest_start": "2026-12-14",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Somerville Arts Council": [
@@ -42358,6 +43138,21 @@
         "latest_start": "2027-02-13",
         "earliest_start": "2026-12-13",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Somerville Arts Council",
+        "events": 2,
+        "date_span_days": 60,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 2,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 1999,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-13",
+        "earliest_start": "2026-12-16",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Thursday Morning Talks": [
@@ -42750,6 +43545,21 @@
         "latest_start": "2027-02-25",
         "earliest_start": "2027-01-07",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Thursday Morning Talks",
+        "events": 8,
+        "date_span_days": 50,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 443,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-02-25",
+        "earliest_start": "2027-01-07",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Venture Caf\u00e9 Cambridge": [
@@ -43142,6 +43952,21 @@
         "latest_start": "2026-12-17",
         "earliest_start": "2026-12-10",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Venture Caf\u00e9 Cambridge",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 398,
+        "null_venue_rate": 0.0,
+        "latest_start": "2026-12-17",
+        "earliest_start": "2026-12-17",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ],
     "Farrington Nature Linc": [
@@ -43204,6 +44029,21 @@
         "latest_start": "2027-01-09",
         "earliest_start": "2027-01-09",
         "run_id": "2026-12-13T21-16-35Z"
+      },
+      {
+        "source": "Farrington Nature Linc",
+        "events": 1,
+        "date_span_days": 1,
+        "max_events_one_day": 1,
+        "max_events_one_timestamp": 1,
+        "distinct_titles_ratio": 1.0,
+        "distinct_venues": 1,
+        "distinct_images_ratio": 1.0,
+        "median_description_len": 687,
+        "null_venue_rate": 0.0,
+        "latest_start": "2027-01-09",
+        "earliest_start": "2027-01-09",
+        "run_id": "2026-12-15T01-19-59Z"
       }
     ]
   }
