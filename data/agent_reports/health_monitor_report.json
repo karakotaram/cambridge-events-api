@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-15T01:28:15.646317",
-  "total_events": 5650,
+  "timestamp": "2026-12-16T02:20:05.403452",
+  "total_events": 5701,
   "total_sources": 99,
   "history_runs": 6,
   "alerts": [
-    {
-      "source": "Central Square BID",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    },
     {
       "source": "Gallery 263",
       "severity": "MISSING",
       "current": 0,
       "average": 1.8,
       "message": "Source disappeared from data (avg: 2)"
+    },
+    {
+      "source": "Central Square BID",
+      "severity": "MISSING",
+      "current": 0,
+      "average": 1.0,
+      "message": "Source disappeared from data (avg: 1)"
     },
     {
       "source": "Harvard Museums of Science & Culture",
