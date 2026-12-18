@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-17T12:56:20.594340",
-  "total_events": 5741,
+  "timestamp": "2026-12-18T12:36:23.464211",
+  "total_events": 5816,
   "total_sources_registered": 116,
-  "total_sources_with_events": 100,
+  "total_sources_with_events": 98,
   "healthy": [
     {
       "source": "Lamplighter Brewing",
-      "event_count": 22,
+      "event_count": 18,
       "days_since_scrape": 0
     },
     {
       "source": "Boston Swing Central",
       "event_count": 2,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "The Comedy Studio",
-      "event_count": 128,
+      "event_count": 142,
       "days_since_scrape": 0
     },
     {
       "source": "The Dance Complex",
-      "event_count": 628,
+      "event_count": 624,
       "days_since_scrape": 0
     },
     {
@@ -37,12 +37,12 @@
     },
     {
       "source": "Harvard Art Museums",
-      "event_count": 58,
+      "event_count": 57,
       "days_since_scrape": 0
     },
     {
       "source": "Brattle Theatre",
-      "event_count": 107,
+      "event_count": 151,
       "days_since_scrape": 0
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "source": "The Mad Monkfish",
-      "event_count": 17,
+      "event_count": 16,
       "days_since_scrape": 0
     },
     {
@@ -97,17 +97,17 @@
     },
     {
       "source": "City of Cambridge",
-      "event_count": 699,
+      "event_count": 710,
       "days_since_scrape": 0
     },
     {
       "source": "Somerville Theatre",
-      "event_count": 22,
+      "event_count": 19,
       "days_since_scrape": 0
     },
     {
       "source": "City of Somerville",
-      "event_count": 123,
+      "event_count": 110,
       "days_since_scrape": 0
     },
     {
@@ -122,17 +122,17 @@
     },
     {
       "source": "Longy School of Music",
-      "event_count": 27,
+      "event_count": 26,
       "days_since_scrape": 0
     },
     {
       "source": "Skip the Small Talk",
-      "event_count": 19,
+      "event_count": 22,
       "days_since_scrape": 0
     },
     {
       "source": "MIT Events",
-      "event_count": 54,
+      "event_count": 58,
       "days_since_scrape": 0
     },
     {
@@ -147,12 +147,12 @@
     },
     {
       "source": "The Lily Pad",
-      "event_count": 84,
+      "event_count": 111,
       "days_since_scrape": 0
     },
     {
       "source": "The Middle East",
-      "event_count": 127,
+      "event_count": 126,
       "days_since_scrape": 0
     },
     {
@@ -162,7 +162,7 @@
     },
     {
       "source": "Arts at the Armory",
-      "event_count": 125,
+      "event_count": 124,
       "days_since_scrape": 0
     },
     {
@@ -172,12 +172,12 @@
     },
     {
       "source": "American Repertory Theater",
-      "event_count": 81,
+      "event_count": 80,
       "days_since_scrape": 0
     },
     {
       "source": "Assembly Row",
-      "event_count": 8,
+      "event_count": 6,
       "days_since_scrape": 0
     },
     {
@@ -197,22 +197,17 @@
     },
     {
       "source": "Somerville Museum",
-      "event_count": 6,
-      "days_since_scrape": 0
-    },
-    {
-      "source": "Caf\u00e9 Zing",
-      "event_count": 1,
+      "event_count": 5,
       "days_since_scrape": 0
     },
     {
       "source": "Remnant Brewing",
-      "event_count": 11,
+      "event_count": 10,
       "days_since_scrape": 0
     },
     {
       "source": "Sanders Theatre",
-      "event_count": 15,
+      "event_count": 14,
       "days_since_scrape": 0
     },
     {
@@ -223,17 +218,17 @@
     {
       "source": "Regent Theatre",
       "event_count": 14,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Harvard Book Store",
       "event_count": 12,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Aeronaut Brewing",
       "event_count": 6,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Arrow Street Arts",
@@ -242,12 +237,12 @@
     },
     {
       "source": "Bow Market",
-      "event_count": 48,
+      "event_count": 49,
       "days_since_scrape": 0
     },
     {
       "source": "The Jungle",
-      "event_count": 13,
+      "event_count": 14,
       "days_since_scrape": 0
     },
     {
@@ -281,13 +276,8 @@
       "days_since_scrape": 0
     },
     {
-      "source": "Dave Bryant Third Thursdays",
-      "event_count": 1,
-      "days_since_scrape": 0
-    },
-    {
       "source": "NESFA",
-      "event_count": 66,
+      "event_count": 65,
       "days_since_scrape": 0
     },
     {
@@ -298,7 +288,7 @@
     {
       "source": "Crystal Ballroom",
       "event_count": 29,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Woodberry Poetry Room",
@@ -317,12 +307,12 @@
     },
     {
       "source": "Harvard Gazette",
-      "event_count": 65,
+      "event_count": 64,
       "days_since_scrape": 0
     },
     {
       "source": "Cambridge Foundry",
-      "event_count": 52,
+      "event_count": 51,
       "days_since_scrape": 0
     },
     {
@@ -338,12 +328,12 @@
     {
       "source": "Somerville Arts Council",
       "event_count": 2,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "SomArt Space",
       "event_count": 48,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Somerville Bike Kitchen",
@@ -377,12 +367,12 @@
     },
     {
       "source": "Club Passim",
-      "event_count": 73,
+      "event_count": 72,
       "days_since_scrape": 0
     },
     {
       "source": "The Cantab Lounge",
-      "event_count": 111,
+      "event_count": 110,
       "days_since_scrape": 0
     },
     {
@@ -403,7 +393,7 @@
     {
       "source": "ManRay",
       "event_count": 48,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Lovestruck Books",
@@ -412,7 +402,7 @@
     },
     {
       "source": "Pandemonium Books & Games",
-      "event_count": 137,
+      "event_count": 133,
       "days_since_scrape": 0
     },
     {
@@ -437,95 +427,95 @@
     },
     {
       "source": "Have to Dance",
-      "event_count": 3,
+      "event_count": 2,
       "days_since_scrape": 0
     },
     {
       "source": "The Boston Calendar",
-      "event_count": 137,
+      "event_count": 130,
       "days_since_scrape": 0
     },
     {
       "source": "MIT List Visual Arts Center",
       "event_count": 3,
-      "days_since_scrape": 9
+      "days_since_scrape": 10
     },
     {
       "source": "Venture Caf\u00e9 Cambridge",
       "event_count": 1,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Global Arts Live",
-      "event_count": 61,
+      "event_count": 63,
       "days_since_scrape": 0
     },
     {
       "source": "MIT Museum",
       "event_count": 17,
-      "days_since_scrape": 2
+      "days_since_scrape": 3
     },
     {
       "source": "Harvard Square",
-      "event_count": 154,
+      "event_count": 151,
       "days_since_scrape": 0
     },
     {
       "source": "BostonShows.org",
-      "event_count": 504,
+      "event_count": 530,
       "days_since_scrape": 0
     },
     {
       "source": "User Submitted",
       "event_count": 420,
-      "days_since_scrape": 0
+      "days_since_scrape": 1
     }
   ],
   "stale": [
     {
       "source": "Lizard Lounge",
       "ci": true,
-      "event_count": 11,
-      "days_stale": 29,
+      "event_count": 10,
+      "days_stale": 30,
       "latest_scraped": "2026-11-17T15:59:41.967736",
       "threshold_days": 3,
-      "issue": "Last scraped 29 days ago (threshold: 3)"
+      "issue": "Last scraped 30 days ago (threshold: 3)"
     },
     {
       "source": "Porter Square Books",
       "ci": false,
       "event_count": 30,
-      "days_stale": 23,
+      "days_stale": 24,
       "latest_scraped": "2026-11-23T15:01:11.668734",
       "threshold_days": 14,
-      "issue": "Last scraped 23 days ago (threshold: 14)"
+      "issue": "Last scraped 24 days ago (threshold: 14)"
     },
     {
       "source": "Cambridge Center for Adult Education",
       "ci": true,
       "event_count": 1,
-      "days_stale": 14,
+      "days_stale": 15,
       "latest_scraped": "2026-12-03T07:02:27.561580",
       "threshold_days": 3,
-      "issue": "Last scraped 14 days ago (threshold: 3)"
+      "issue": "Last scraped 15 days ago (threshold: 3)"
     },
     {
       "source": "Thursday Morning Talks",
       "ci": true,
       "event_count": 8,
-      "days_stale": 27,
+      "days_stale": 28,
       "latest_scraped": "2026-11-19T15:47:52.081826",
       "threshold_days": 3,
-      "issue": "Last scraped 27 days ago (threshold: 3)"
+      "issue": "Last scraped 28 days ago (threshold: 3)"
     },
     {
       "source": "MIT Art, Culture and Technology",
       "ci": false,
       "event_count": 1,
-      "days_stale": 30,
+      "days_stale": 31,
       "latest_scraped": "2026-11-16T20:45:20.120490",
       "threshold_days": 14,
-      "issue": "Last scraped 30 days ago (threshold: 14)"
+      "issue": "Last scraped 31 days ago (threshold: 14)"
     }
   ],
   "missing": [
@@ -550,6 +540,11 @@
       "issue": "No events in data"
     },
     {
+      "source": "Caf\u00e9 Zing",
+      "ci": true,
+      "issue": "No events in data"
+    },
+    {
       "source": "First Street Market",
       "ci": true,
       "issue": "No events in data"
@@ -566,6 +561,11 @@
     },
     {
       "source": "Cambridge Society for Early Music",
+      "ci": true,
+      "issue": "No events in data"
+    },
+    {
+      "source": "Dave Bryant Third Thursdays",
       "ci": true,
       "issue": "No events in data"
     },
@@ -612,9 +612,9 @@
   ],
   "unregistered": [],
   "summary": {
-    "healthy": 95,
+    "healthy": 93,
     "stale": 5,
-    "missing": 16,
+    "missing": 18,
     "unregistered": 0
   }
 }
