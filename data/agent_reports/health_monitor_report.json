@@ -1,29 +1,14 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-23T13:39:15.359040",
-  "total_events": 5425,
-  "total_sources": 97,
+  "timestamp": "2026-12-24T13:46:31.049573",
+  "total_events": 5522,
+  "total_sources": 99,
   "history_runs": 6,
-  "alerts": [
-    {
-      "source": "Woodberry Poetry Room",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    },
-    {
-      "source": "Central Square BID",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    }
-  ],
+  "alerts": [],
   "diagnosis": null,
   "summary": {
     "critical": 0,
     "warning": 0,
-    "missing": 2
+    "missing": 0
   }
 }
