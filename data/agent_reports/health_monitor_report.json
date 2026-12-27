@@ -1,22 +1,14 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-26T12:56:39.014580",
-  "total_events": 5561,
-  "total_sources": 98,
+  "timestamp": "2026-12-27T13:06:12.430231",
+  "total_events": 5533,
+  "total_sources": 99,
   "history_runs": 6,
-  "alerts": [
-    {
-      "source": "Central Square BID",
-      "severity": "MISSING",
-      "current": 0,
-      "average": 1.0,
-      "message": "Source disappeared from data (avg: 1)"
-    }
-  ],
+  "alerts": [],
   "diagnosis": null,
   "summary": {
     "critical": 0,
     "warning": 0,
-    "missing": 1
+    "missing": 0
   }
 }
