@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-28T16:21:01.384782",
-  "total_events": 5515,
+  "timestamp": "2026-12-29T15:03:00.700912",
+  "total_events": 5700,
   "total_sources_registered": 116,
   "total_sources_with_events": 98,
   "healthy": [
     {
       "source": "Lamplighter Brewing",
-      "event_count": 17,
+      "event_count": 16,
       "days_since_scrape": 0
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "source": "The Dance Complex",
-      "event_count": 696,
+      "event_count": 717,
       "days_since_scrape": 0
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "source": "Brattle Theatre",
-      "event_count": 125,
+      "event_count": 122,
       "days_since_scrape": 0
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "source": "City of Cambridge",
-      "event_count": 704,
+      "event_count": 856,
       "days_since_scrape": 0
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "source": "City of Somerville",
-      "event_count": 108,
+      "event_count": 116,
       "days_since_scrape": 0
     },
     {
@@ -132,7 +132,7 @@
     },
     {
       "source": "MIT Events",
-      "event_count": 73,
+      "event_count": 74,
       "days_since_scrape": 0
     },
     {
@@ -147,13 +147,13 @@
     },
     {
       "source": "The Lily Pad",
-      "event_count": 147,
+      "event_count": 146,
       "days_since_scrape": 0
     },
     {
       "source": "The Middle East",
-      "event_count": 115,
-      "days_since_scrape": 1
+      "event_count": 119,
+      "days_since_scrape": 0
     },
     {
       "source": "Portico Brewing",
@@ -162,7 +162,7 @@
     },
     {
       "source": "Arts at the Armory",
-      "event_count": 134,
+      "event_count": 133,
       "days_since_scrape": 0
     },
     {
@@ -172,7 +172,7 @@
     },
     {
       "source": "American Repertory Theater",
-      "event_count": 69,
+      "event_count": 68,
       "days_since_scrape": 0
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "source": "Somerville Museum",
-      "event_count": 5,
+      "event_count": 7,
       "days_since_scrape": 0
     },
     {
@@ -207,23 +207,13 @@
     },
     {
       "source": "Remnant Brewing",
-      "event_count": 6,
+      "event_count": 5,
       "days_since_scrape": 0
     },
     {
       "source": "Longfellow House",
       "event_count": 1,
-      "days_since_scrape": 1
-    },
-    {
-      "source": "Regent Theatre",
-      "event_count": 14,
-      "days_since_scrape": 14
-    },
-    {
-      "source": "Harvard Book Store",
-      "event_count": 12,
-      "days_since_scrape": 14
+      "days_since_scrape": 0
     },
     {
       "source": "Aeronaut Brewing",
@@ -237,7 +227,7 @@
     },
     {
       "source": "Bow Market",
-      "event_count": 41,
+      "event_count": 40,
       "days_since_scrape": 0
     },
     {
@@ -257,7 +247,7 @@
     },
     {
       "source": "McCarthy's Toad",
-      "event_count": 28,
+      "event_count": 32,
       "days_since_scrape": 0
     },
     {
@@ -367,17 +357,17 @@
     },
     {
       "source": "The Cantab Lounge",
-      "event_count": 99,
+      "event_count": 97,
       "days_since_scrape": 0
     },
     {
       "source": "The Burren",
-      "event_count": 152,
+      "event_count": 150,
       "days_since_scrape": 0
     },
     {
       "source": "24 Hour Music",
-      "event_count": 6,
+      "event_count": 7,
       "days_since_scrape": 0
     },
     {
@@ -392,12 +382,12 @@
     },
     {
       "source": "Lovestruck Books",
-      "event_count": 17,
+      "event_count": 18,
       "days_since_scrape": 0
     },
     {
       "source": "Pandemonium Books & Games",
-      "event_count": 142,
+      "event_count": 143,
       "days_since_scrape": 0
     },
     {
@@ -427,7 +417,7 @@
     },
     {
       "source": "The Boston Calendar",
-      "event_count": 111,
+      "event_count": 108,
       "days_since_scrape": 0
     },
     {
@@ -446,18 +436,13 @@
       "days_since_scrape": 0
     },
     {
-      "source": "MIT Museum",
-      "event_count": 17,
-      "days_since_scrape": 14
-    },
-    {
       "source": "Harvard Square",
       "event_count": 161,
       "days_since_scrape": 0
     },
     {
       "source": "BostonShows.org",
-      "event_count": 512,
+      "event_count": 518,
       "days_since_scrape": 0
     }
   ],
@@ -475,28 +460,46 @@
       "source": "Sanders Theatre",
       "ci": true,
       "event_count": 14,
-      "days_stale": 11,
+      "days_stale": 12,
       "latest_scraped": "2026-12-17T12:56:19.157747",
       "threshold_days": 3,
-      "issue": "Last scraped 11 days ago (threshold: 3)"
+      "issue": "Last scraped 12 days ago (threshold: 3)"
+    },
+    {
+      "source": "Regent Theatre",
+      "ci": false,
+      "event_count": 14,
+      "days_stale": 15,
+      "latest_scraped": "2026-12-14T15:01:33.625487",
+      "threshold_days": 14,
+      "issue": "Last scraped 15 days ago (threshold: 14)"
     },
     {
       "source": "Porter Square Books",
       "ci": false,
       "event_count": 30,
-      "days_stale": 35,
+      "days_stale": 36,
       "latest_scraped": "2026-11-23T15:01:11.668734",
       "threshold_days": 14,
-      "issue": "Last scraped 35 days ago (threshold: 14)"
+      "issue": "Last scraped 36 days ago (threshold: 14)"
+    },
+    {
+      "source": "Harvard Book Store",
+      "ci": false,
+      "event_count": 12,
+      "days_stale": 15,
+      "latest_scraped": "2026-12-14T15:01:33.625631",
+      "threshold_days": 14,
+      "issue": "Last scraped 15 days ago (threshold: 14)"
     },
     {
       "source": "Cambridge Center for Adult Education",
       "ci": true,
       "event_count": 1,
-      "days_stale": 25,
+      "days_stale": 26,
       "latest_scraped": "2026-12-03T07:02:27.561580",
       "threshold_days": 3,
-      "issue": "Last scraped 25 days ago (threshold: 3)"
+      "issue": "Last scraped 26 days ago (threshold: 3)"
     },
     {
       "source": "Thursday Morning Talks",
@@ -511,10 +514,19 @@
       "source": "MIT Art, Culture and Technology",
       "ci": false,
       "event_count": 1,
-      "days_stale": 41,
+      "days_stale": 42,
       "latest_scraped": "2026-11-16T20:45:20.120490",
       "threshold_days": 14,
-      "issue": "Last scraped 41 days ago (threshold: 14)"
+      "issue": "Last scraped 42 days ago (threshold: 14)"
+    },
+    {
+      "source": "MIT Museum",
+      "ci": false,
+      "event_count": 17,
+      "days_stale": 15,
+      "latest_scraped": "2026-12-14T15:01:33.627346",
+      "threshold_days": 14,
+      "issue": "Last scraped 15 days ago (threshold: 14)"
     },
     {
       "source": "User Submitted",
@@ -620,8 +632,8 @@
   ],
   "unregistered": [],
   "summary": {
-    "healthy": 91,
-    "stale": 7,
+    "healthy": 88,
+    "stale": 10,
     "missing": 18,
     "unregistered": 0
   }
