@@ -1,10 +1,24 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-29T15:03:00.543350",
-  "total_events": 5700,
-  "total_sources": 98,
+  "timestamp": "2026-12-30T14:08:51.555633",
+  "total_events": 5751,
+  "total_sources": 99,
   "history_runs": 6,
   "alerts": [
+    {
+      "source": "24 Hour Music",
+      "severity": "WARNING",
+      "current": 2,
+      "average": 5.0,
+      "message": "2 events vs avg 5 (40%)"
+    },
+    {
+      "source": "The Jungle",
+      "severity": "WARNING",
+      "current": 2,
+      "average": 4.7,
+      "message": "2 events vs avg 5 (43%)"
+    },
     {
       "source": "Central Square BID",
       "severity": "MISSING",
@@ -16,7 +30,7 @@
   "diagnosis": null,
   "summary": {
     "critical": 0,
-    "warning": 0,
+    "warning": 2,
     "missing": 1
   }
 }
