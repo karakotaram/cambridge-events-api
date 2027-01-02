@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "timestamp": "2027-01-01T14:56:27.998339",
-  "total_events": 5716,
-  "total_sources": 97,
+  "timestamp": "2027-01-02T13:38:59.954839",
+  "total_events": 5765,
+  "total_sources": 96,
   "history_runs": 6,
   "alerts": [
     {
@@ -13,24 +13,31 @@
       "message": "0 events (avg: 9) - scraper may be broken"
     },
     {
+      "source": "Central Square BID",
+      "severity": "MISSING",
+      "current": 0,
+      "average": 1.0,
+      "message": "Source disappeared from data (avg: 1)"
+    },
+    {
       "source": "The Jungle",
       "severity": "MISSING",
       "current": 0,
-      "average": 3.6,
-      "message": "Source disappeared from data (avg: 4)"
+      "average": 3.0,
+      "message": "Source disappeared from data (avg: 3)"
     },
     {
       "source": "Assembly Row",
       "severity": "MISSING",
       "current": 0,
-      "average": 1.6,
+      "average": 1.5,
       "message": "Source disappeared from data (avg: 2)"
     }
   ],
-  "diagnosis": "- **HTML structure changed** \u2013 the page\u2019s DOM (tags, classes, IDs, or URLs) was updated, so the scraper\u2019s selectors no longer match any event elements.  \n- **Content now loaded via JavaScript/AJAX** \u2013 events are fetched dynamically after the initial HTML load; a simple HTTP\u2011GET parser sees an empty list.  \n- **Access blocked or throttled** \u2013 the site started returning a 403/429, a CAPTCHA, or a \u201cno results\u201d placeholder when it detects automated traffic.  \n- **Date\u2011filter or query parameters altered** \u2013 the scraper\u2019s request (e.g., default date range) now points to a period with no events, or the site changed the required query string format.",
+  "diagnosis": "- **HTML structure changed** \u2013 the page\u2019s DOM (tags, classes, IDs, or layout) was updated, so the scraper\u2019s selectors no longer match any elements.  \n- **Content now loaded via JavaScript/AJAX** \u2013 events are fetched dynamically after the initial HTML load; a simple HTTP request returns an empty placeholder.  \n- **Access blocked or throttled** \u2013 the site started returning a 403/429, a CAPTCHA, or a \u201cno data\u201d page when it detects automated traffic (IP blocking, missing headers, missing cookies).  \n- **URL or query parameters changed** \u2013 the endpoint the scraper calls (e.g., a calendar feed or API) was moved, renamed, or now requires authentication/parameters, resulting in an empty response.",
   "summary": {
     "critical": 1,
     "warning": 0,
-    "missing": 2
+    "missing": 3
   }
 }
